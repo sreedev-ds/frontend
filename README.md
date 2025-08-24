@@ -109,11 +109,4 @@ VITE_API_BASE_URL=http://localhost:3030
 
 ---
 
-MIT License
 
-
----
-
-If you want, I can also create a **combined README for both frontend and backend** so your project has a single document for setup, running, and development instructions. This is handy if you plan to share or deploy the project.  
-
-Do you want me to do that?
